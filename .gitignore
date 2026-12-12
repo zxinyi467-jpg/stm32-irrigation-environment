@@ -1,0 +1,6 @@
+*.exe
+*.obj
+*.o
+*.axf
+*.hex
+__pycache__/

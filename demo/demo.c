@@ -108,7 +108,7 @@ int pump_step(int h,int prev,int lo,int hi){
  if(h>=hi)return 0;
  return prev!=0;
 }
-#ifndef TARGET_F103
+#if !defined(TARGET_F103) && !defined(SYSTEM_TEST)
 int main(void){
  int samples[]={29,31,29,31,45,44,-1},expect[]={1,1,1,1,0,0,0},on=0;
  uint8_t l,h;uint32_t sec;
