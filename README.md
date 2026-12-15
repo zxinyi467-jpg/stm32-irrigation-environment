@@ -4,7 +4,9 @@ STM32F103C8T6 采集电容式土壤探头信号，通过继电器控制水泵，
 
 **实物联调 · 2026-12-14**　探头在空气中时水泵启动，探头入水后水泵停止。两路采集与水泵控制已在同一主程序中运行，DHT11 当次读数为 **15 °C、46% RH**。ESP-01S 正在调试 AT 通信，OLED 尚未接入。
 
-[主程序](firmware/stm32-main.c) · [源码与调试指南](firmware/README.md) · [台架验证记录](docs/irrigation.md) · [PC 辅助测试](TESTING.md) · [配套 PCB 设计](https://github.com/zxinyi467-jpg/pcb-oled-flash-2layer)
+[主程序](firmware/stm32-main.c) · [源码与调试指南](firmware/README.md) · [台架验证记录](docs/irrigation.md) · [PC 辅助测试](TESTING.md) · [智能灌溉底板 v1.1](https://github.com/zxinyi467-jpg/pcb-oled-flash-2layer)
+
+**配套底板 · 2026-12-15**　[双层底板 v1.1 的原理图、PCB 与 3D 预览](https://github.com/zxinyi467-jpg/pcb-oled-flash-2layer/tree/main/hardware/v1.1)已公开。新板已下单，尚未点亮。下文的接线和读数来自面包板原型。
 
 ## 系统组成与接线
 
