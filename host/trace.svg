@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 432" font-family="Arial,sans-serif" fill="#183448"><rect width="940" height="432" rx="14" fill="#f5f8fa"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 464" font-family="Arial,sans-serif" fill="#183448"><rect width="940" height="432" rx="14" fill="#f5f8fa"/>
 <text x="30" y="37" font-size="23" fill="#183448">Irrigation control  /  16 simulated samples</text>
 <text x="168" y="70" font-size="15" fill="#73879b">Raw (%)</text>
 <text x="340" y="70" font-size="15" fill="#006f67">3-point mean (%)</text>
@@ -136,4 +136,5 @@
 <text x="878" y="384" font-size="14" fill="#183448">15</text>
 <text x="19" y="384" font-size="14" fill="#183448">Sample</text>
 <text x="158" y="416" font-size="13" fill="#183448">Dark = ON / connected      Light = OFF / offline      Inputs are synthetic, not hardware measurements.</text>
+<rect y="432" width="940" height="32" fill="#f5f9fb"/><text x="926" y="454" font-size="16" font-family="Microsoft YaHei, sans-serif" text-anchor="end" opacity=".68" fill="#082d44">张鑫溢 · github.com/zxinyi467-jpg</text>
 </svg>

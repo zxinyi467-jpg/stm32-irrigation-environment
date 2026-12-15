@@ -3,7 +3,7 @@ from pathlib import Path
 base=Path(__file__).resolve().parent
 rows=list(csv.DictReader((base/'trace.csv').read_text().splitlines()))
 assert len(rows)==16
-s=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 432" font-family="Arial,sans-serif" fill="#183448"><rect width="940" height="432" rx="14" fill="#f5f8fa"/>']
+s=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 464" font-family="Arial,sans-serif" fill="#183448"><rect width="940" height="432" rx="14" fill="#f5f8fa"/>']
 def txt(x,y,label,size=14,color='#183448'):
     s.append(f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{label}</text>')
 txt(30,37,'Irrigation control  /  16 simulated samples',23)
@@ -28,4 +28,5 @@ for j,(k,label) in enumerate([('naive_pump','Single threshold'),('pump','Mean + 
         s.append(f'<rect x="{158+47*i}" y="{y}" width="44" height="23" rx="3" fill="{c}"/>')
         if j==2:txt(173+47*i,384,i)
 txt(19,384,'Sample');txt(158,416,'Dark = ON / connected      Light = OFF / offline      Inputs are synthetic, not hardware measurements.',13)
-(base/'trace.svg').write_text('\n'.join(s+['</svg>']))
+s.append('<rect y="432" width="940" height="32" fill="#f5f9fb"/><text x="926" y="454" font-size="16" font-family="Microsoft YaHei, sans-serif" text-anchor="end" opacity=".68" fill="#082d44">张鑫溢 · github.com/zxinyi467-jpg</text>')
+(base/'trace.svg').write_text('\n'.join(s+['</svg>']), encoding='utf-8')
