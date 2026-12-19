@@ -1,0 +1,10 @@
+private/
+node_modules/
+*.log
+.env*
+*.key
+*.axf
+*.hex
+*.bin
+*.db*
+.pnpm-store/

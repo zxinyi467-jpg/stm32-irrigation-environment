@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"start":"node server.js","test":"node test.js"},"dependencies":{"aedes":"~0.51.3","mqtt":"^5.18.0"}}
